@@ -1,0 +1,27 @@
+{
+  "name": "phpyon-jinja2",
+  "version": "0.1.0",
+  "description": "Jinja2 templates for phpyon: variables, filters, if/for, extends/block, include, autoescape",
+  "keywords": [
+    "phpyon",
+    "jinja2"
+  ],
+  "license": "MIT",
+  "files": [
+    "**/*.py",
+    "**/*.pyi",
+    "**/*.php"
+  ],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": {
+    "url": "https://github.com/olwethumlimi/phpyon-packages/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olwethumlimi/phpyon-packages.git",
+    "directory": "jinja2"
+  },
+  "phpyon": {
+    "module": "jinja2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "phpyon-bcrypt",
+  "version": "0.1.0",
+  "description": "bcrypt for phpyon: password hashing over PHP's password_hash",
+  "keywords": [
+    "phpyon",
+    "bcrypt"
+  ],
+  "license": "MIT",
+  "files": [
+    "**/*.py",
+    "**/*.pyi",
+    "**/*.php"
+  ],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": {
+    "url": "https://github.com/olwethumlimi/phpyon-packages/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olwethumlimi/phpyon-packages.git",
+    "directory": "bcrypt"
+  },
+  "phpyon": {
+    "module": "bcrypt"
+  }
+}
