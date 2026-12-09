@@ -1,5 +1,5 @@
 <?php
-// flasky: Flask for pyphp, written in PHP, with CORS, sessions, cookies, blueprints and uploads built in.
+// flasky: Flask for phpyon, written in PHP, with CORS, sessions, cookies, blueprints and uploads built in.
 //
 //   from flasky import Flasky, CORS, request, jsonify
 //   app = Flasky(__name__)
@@ -195,7 +195,7 @@ class Flasky
             return $this->error($e);
         } catch (Throwable $e) {
             if (!isset($this->errors[500])) {
-                throw $e; // pyphp shows the traceback
+                throw $e; // phpyon shows the traceback
             }
             return $this->error(new HttpError(500, $e->getMessage()));
         }

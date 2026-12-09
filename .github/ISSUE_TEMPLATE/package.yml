@@ -1,5 +1,5 @@
 name: Package request
-description: A package you would like for pyphp
+description: A package you would like for phpyon
 labels: [package]
 body:
   - type: input

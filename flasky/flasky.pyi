@@ -1,4 +1,4 @@
-"""flasky: Flask for pyphp, written in PHP, with CORS, sessions, cookies, blueprints and uploads. This file is for your editor."""
+"""flasky: Flask for phpyon, written in PHP, with CORS, sessions, cookies, blueprints and uploads. This file is for your editor."""
 from typing import Any, Callable
 
 

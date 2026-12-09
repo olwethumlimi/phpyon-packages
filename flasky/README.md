@@ -1,15 +1,15 @@
-# pyphp-flasky
+# phpyon-flasky
 
-Flask for [pyphp](https://www.npmjs.com/package/pyphp), written in PHP. CORS,
+Flask for [phpyon](https://www.npmjs.com/package/phpyon), written in PHP. CORS,
 sessions, cookies, blueprints and uploads are built in: one package, nothing
 else to install.
 
-Needs pyphp 0.1.0-beta.3 or newer.
+Needs phpyon 0.1.0-beta.3 or newer.
 
 ## Install
 
 ```
-pyphp add flasky
+phpyon add flasky
 ```
 
 ## Use it
@@ -74,7 +74,7 @@ app.run()
 | templates | `render_template_string("<h1>{{ user.name }}</h1>", {"user": u})`: escaped; `{{ html\|safe }}` as it is |
 | tests | `app.handle(Request("GET", "/users/1"))` gives the response without a server |
 
-Every request must reach `index.php`. pyphp's `.htaccess` and `nginx.conf`
+Every request must reach `index.php`. phpyon's `.htaccess` and `nginx.conf`
 already send them there.
 
 ## Files
@@ -84,7 +84,7 @@ already send them there.
 - `flasky/helpers.php`: `request()`, `session()`, `jsonify` and the other helpers
 - `flasky.pyi`: what your editor sees
 
-pyphp copies the two files in `flasky/` with `flasky.php`, because it loads
+phpyon copies the two files in `flasky/` with `flasky.php`, because it loads
 them with `require_once __DIR__ . '/...'`.
 
 ## Licence

@@ -121,7 +121,7 @@ function escape($text): string
     return htmlspecialchars((string) $text, ENT_QUOTES, 'UTF-8');
 }
 
-/** pyphp's lists and dicts (PyList, PyDict) as plain PHP arrays. */
+/** phpyon's lists and dicts (PyList, PyDict) as plain PHP arrays. */
 function flasky_plain($value)
 {
     if ($value instanceof PyList || $value instanceof PyDict) {

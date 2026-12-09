@@ -1,9 +1,9 @@
 {
-  "name": "pyphp-flasky",
-  "version": "0.2.0",
-  "description": "A pyphp package: import flasky",
+  "name": "phpyon-flasky",
+  "version": "0.1.0",
+  "description": "A phpyon package: import flasky",
   "keywords": [
-    "pyphp"
+    "phpyon"
   ],
   "license": "MIT",
   "files": [
@@ -11,16 +11,16 @@
     "**/*.pyi",
     "**/*.php"
   ],
-  "pyphp": {
+  "phpyon": {
     "module": "flasky"
   },
-  "homepage": "https://github.com/olwethumlimi/pyphp-packages",
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
   "bugs": {
-    "url": "https://github.com/olwethumlimi/pyphp-packages/issues"
+    "url": "https://github.com/olwethumlimi/phpyon-packages/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/olwethumlimi/pyphp-packages.git",
+    "url": "git+https://github.com/olwethumlimi/phpyon-packages.git",
     "directory": "flasky"
   }
 }
