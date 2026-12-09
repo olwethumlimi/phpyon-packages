@@ -5,7 +5,8 @@ Each folder is published to npm on its own as `phpyon-<name>`.
 
 | Folder | npm | What it is |
 |---|---|---|
-| [flasky](flasky/) | `phpyon-flasky` | A small Flask, written in PHP |
+| [flasky](flasky/) | `phpyon-flasky` | Flask with CORS, sessions, blueprints, uploads |
+| [requests](requests/) | `phpyon-requests` | Python's requests: HTTP calls to other APIs |
 
 ## Use one
 

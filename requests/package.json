@@ -1,0 +1,12 @@
+{
+  "name": "phpyon-requests",
+  "version": "0.1.0",
+  "description": "Python's requests for phpyon, written in PHP: get, post, json, headers, timeouts",
+  "keywords": ["phpyon", "requests", "http"],
+  "license": "MIT",
+  "files": ["**/*.py", "**/*.pyi", "**/*.php"],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": { "url": "https://github.com/olwethumlimi/phpyon-packages/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/olwethumlimi/phpyon-packages.git", "directory": "requests" },
+  "phpyon": { "module": "requests" }
+}
