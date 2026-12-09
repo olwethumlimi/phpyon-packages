@@ -192,19 +192,22 @@ class Flasky
             }
             throw new HttpError($allowed ? 405 : 404);
         } catch (HttpError $e) {
-            return $this->error($e);
+            return $this->error($e, $request);
         } catch (Throwable $e) {
             if (!isset($this->errors[500])) {
                 throw $e; // phpyon shows the traceback
             }
-            return $this->error(new HttpError(500, $e->getMessage()));
+            return $this->error(new HttpError(500, $e->getMessage()), $request);
         }
     }
 
-    private function error(HttpError $e): Response
+    /** abort(404, "..."): the error handler's answer, else JSON {"error": ...} for API clients, else text for browsers. */
+    private function error(HttpError $e, Request $request): Response
     {
         $handler = $this->errors[$e->status] ?? null;
-        $response = $handler !== null ? Response::of($handler($e)) : new Response(escape($e->getMessage()), $e->status);
+        $browser = strpos((string) $request->header('Accept', ''), 'text/html') !== false;
+        $plain = $browser ? new Response(escape($e->getMessage()), $e->status) : jsonify(['error' => $e->getMessage(), 'status' => $e->status], $e->status);
+        $response = $handler !== null ? Response::of($handler($e)) : $plain;
         $response->status = $handler !== null && $response->status === 200 ? $e->status : $response->status;
         return $response;
     }
