@@ -1,0 +1,11 @@
+{
+  "name": "pyphp-flasky",
+  "version": "0.1.0",
+  "description": "A pyphp package: import flasky",
+  "keywords": ["pyphp"],
+  "license": "MIT",
+  "files": ["**/*.py", "**/*.pyi", "**/*.php"],
+  "pyphp": {
+    "module": "flasky"
+  }
+}
