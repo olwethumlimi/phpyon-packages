@@ -1,0 +1,32 @@
+{
+  "name": "phpyon-pymysql",
+  "version": "0.1.0",
+  "description": "Python's PyMySQL (DB-API) for phpyon, over PHP's PDO: MySQL and MariaDB",
+  "keywords": [
+    "phpyon",
+    "pymysql",
+    "database",
+    "sql"
+  ],
+  "license": "MIT",
+  "files": [
+    "**/*.py",
+    "**/*.pyi",
+    "**/*.php"
+  ],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": {
+    "url": "https://github.com/olwethumlimi/phpyon-packages/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olwethumlimi/phpyon-packages.git",
+    "directory": "pymysql"
+  },
+  "phpyon": {
+    "module": "pymysql"
+  },
+  "dependencies": {
+    "phpyon-dbapi": "^0.1.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "phpyon-psycopg",
+  "version": "0.1.0",
+  "description": "Python's psycopg (DB-API) for phpyon, over PHP's PDO: PostgreSQL",
+  "keywords": [
+    "phpyon",
+    "psycopg",
+    "database",
+    "sql"
+  ],
+  "license": "MIT",
+  "files": [
+    "**/*.py",
+    "**/*.pyi",
+    "**/*.php"
+  ],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": {
+    "url": "https://github.com/olwethumlimi/phpyon-packages/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olwethumlimi/phpyon-packages.git",
+    "directory": "psycopg"
+  },
+  "phpyon": {
+    "module": "psycopg"
+  },
+  "dependencies": {
+    "phpyon-dbapi": "^0.1.0"
+  }
+}

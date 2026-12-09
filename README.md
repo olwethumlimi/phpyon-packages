@@ -7,6 +7,11 @@ Each folder is published to npm on its own as `phpyon-<name>`.
 |---|---|---|
 | [flasky](flasky/) | `phpyon-flasky` | Flask with CORS, sessions, blueprints, uploads |
 | [requests](requests/) | `phpyon-requests` | Python's requests: HTTP calls to other APIs |
+| [sqlite3](sqlite3/) | `phpyon-sqlite3` | Python's sqlite3 |
+| [pymysql](pymysql/) | `phpyon-pymysql` | MySQL and MariaDB (PyMySQL) |
+| [psycopg](psycopg/) | `phpyon-psycopg` | PostgreSQL (psycopg) |
+| [dbapi](dbapi/) | `phpyon-dbapi` | the shared core of the three database drivers |
+| [bs4](bs4/) | `phpyon-bs4` | BeautifulSoup: parse HTML, CSS select |
 
 ## Use one
 
@@ -51,3 +56,15 @@ Change `"version"` in its `package.json` before each new publish.
 
 Found a bug in phpyon or one of these packages? [Open an issue](../../issues/new/choose):
 the smallest code that shows it, what happened, and your phpyon and PHP versions.
+
+## Packages that use other packages
+
+List the package in `"dependencies"` in `package.json` and import it in the `.pyi`
+(`import dbapi`); the PHP file loads it with `require_once __DIR__ . '/dbapi.php';`.
+phpyon builds and copies it once, whoever uses it. See `sqlite3/`.
+
+## Testing without npm
+
+A local registry (Verdaccio) stands in for npm until the packages are published:
+`npm publish --registry http://127.0.0.1:4873/` in a package folder, then in a project
+`NPM_CONFIG_REGISTRY=http://127.0.0.1:4873/ phpyon add sqlite3`.

@@ -1,0 +1,12 @@
+{
+  "name": "phpyon-bs4",
+  "version": "0.1.0",
+  "description": "BeautifulSoup for phpyon, written in PHP: find, find_all, CSS select, text and attributes",
+  "keywords": ["phpyon", "beautifulsoup", "bs4", "html", "scraping"],
+  "license": "MIT",
+  "files": ["**/*.py", "**/*.pyi", "**/*.php"],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": { "url": "https://github.com/olwethumlimi/phpyon-packages/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/olwethumlimi/phpyon-packages.git", "directory": "bs4" },
+  "phpyon": { "module": "bs4" }
+}

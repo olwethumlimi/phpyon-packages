@@ -1,0 +1,12 @@
+{
+  "name": "phpyon-dbapi",
+  "version": "0.1.0",
+  "description": "Python's DB-API (connection, cursor) over PHP's PDO: the shared core of phpyon-sqlite3, phpyon-pymysql and phpyon-psycopg",
+  "keywords": ["phpyon", "dbapi", "database", "pdo"],
+  "license": "MIT",
+  "files": ["**/*.py", "**/*.pyi", "**/*.php"],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": { "url": "https://github.com/olwethumlimi/phpyon-packages/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/olwethumlimi/phpyon-packages.git", "directory": "dbapi" },
+  "phpyon": { "module": "dbapi" }
+}

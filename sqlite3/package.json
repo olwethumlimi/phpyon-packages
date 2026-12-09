@@ -1,0 +1,32 @@
+{
+  "name": "phpyon-sqlite3",
+  "version": "0.1.0",
+  "description": "Python's sqlite3 (DB-API) for phpyon, over PHP's PDO",
+  "keywords": [
+    "phpyon",
+    "sqlite3",
+    "database",
+    "sql"
+  ],
+  "license": "MIT",
+  "files": [
+    "**/*.py",
+    "**/*.pyi",
+    "**/*.php"
+  ],
+  "homepage": "https://github.com/olwethumlimi/phpyon-packages",
+  "bugs": {
+    "url": "https://github.com/olwethumlimi/phpyon-packages/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olwethumlimi/phpyon-packages.git",
+    "directory": "sqlite3"
+  },
+  "phpyon": {
+    "module": "sqlite3"
+  },
+  "dependencies": {
+    "phpyon-dbapi": "^0.1.0"
+  }
+}
