@@ -1,4 +1,4 @@
-# silanou-pyphp-packages
+# pyphp-packages
 
 Packages for [pyphp](https://www.npmjs.com/package/pyphp), one folder each.
 Each folder is published to npm on its own as `pyphp-<name>`.
@@ -45,3 +45,8 @@ npm publish
 ```
 
 Change `"version"` in its `package.json` before each new publish.
+
+## Report a problem
+
+Found a bug in pyphp or one of these packages? [Open an issue](../../issues/new/choose):
+the smallest code that shows it, what happened, and your pyphp and PHP versions.

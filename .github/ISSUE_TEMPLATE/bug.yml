@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in pyphp or a package does not work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: pyphp version
+      description: From your project's package.json
+      placeholder: 0.1.0-beta.3
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Package
+      description: The compiler (pyphp), or a package like flasky
+      placeholder: pyphp
+  - type: textarea
+    id: code
+    attributes:
+      label: The smallest code that shows it
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What happened (the error or output)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected (what Python would print, for example)
+  - type: input
+    id: php
+    attributes:
+      label: PHP version and server
+      placeholder: PHP 8.2, Apache shared hosting

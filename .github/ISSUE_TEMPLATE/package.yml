@@ -1,0 +1,17 @@
+name: Package request
+description: A package you would like for pyphp
+labels: [package]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Package
+      placeholder: like Python's requests
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What you would use it for
+    validations:
+      required: true
