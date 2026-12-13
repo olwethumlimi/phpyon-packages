@@ -90,7 +90,14 @@ class Request
     /** The JSON body as a dict, or None. */
     public function json()
     {
-        return json_decode($this->body, true);
+        if (trim($this->body) === '') {
+            return null;
+        }
+        try {
+            return \py_json_decode($this->body); // dicts and lists, as Python's json gives them
+        } catch (\Throwable $e) {
+            return null;
+        }
     }
 
     public function is_json(): bool
